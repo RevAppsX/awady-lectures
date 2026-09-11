@@ -1,0 +1,21 @@
+*.iml
+.gradle
+/local.properties
+.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+
+# Excluded for migration
+build/
+.kotlin/
+*.log
+nul
+
+*.hprof
+*.dmp
+.github/

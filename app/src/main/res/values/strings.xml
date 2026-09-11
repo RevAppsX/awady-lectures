@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">موسوعة الطيبات | ضياء العوضي</string>
+    <string name="powered_by_ai">مدعوم بالذكاء الاصطناعي</string>
+    <string name="watch_on_youtube">مشاهدة الفيديو على يوتيوب</string>
+    <string name="notification_channel_new_lectures">دروس جديدة</string>
+    <string name="notification_new_lectures_title">تمت إضافة دروس جديدة</string>
+    <plurals name="notification_new_lectures_body">
+        <item quantity="zero">لا توجد دروس جديدة</item>
+        <item quantity="one">تمت إضافة درس جديد، اسحب للتحديث</item>
+        <item quantity="two">تمت إضافة درسين جديدين</item>
+        <item quantity="few">تمت إضافة %d دروس جديدة</item>
+        <item quantity="many">تمت إضافة %d درساً جديداً</item>
+        <item quantity="other">تمت إضافة %d درس جديد</item>
+    </plurals>
+</resources>

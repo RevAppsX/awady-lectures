@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Crescent -->
+    <path
+        android:pathData="M54,30 C40,30 29,41 29,55 C29,69 40,80 54,80 C58,80 62,79 65,77 C56,75 49,66 49,55 C49,44 56,35 65,33 C62,31 58,30 54,30 Z"
+        android:fillColor="#E4C567" />
+    <!-- Simple soundwave bars underneath, representing audio lectures -->
+    <path
+        android:pathData="M40,60 h4 v10 h-4 z"
+        android:fillColor="#C9A227" />
+    <path
+        android:pathData="M48,54 h4 v22 h-4 z"
+        android:fillColor="#C9A227" />
+    <path
+        android:pathData="M56,58 h4 v14 h-4 z"
+        android:fillColor="#C9A227" />
+    <path
+        android:pathData="M64,52 h4 v26 h-4 z"
+        android:fillColor="#C9A227" />
+</vector>
